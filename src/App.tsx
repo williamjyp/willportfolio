@@ -3,8 +3,6 @@ import myImage from './assets/DSCF9177.jpg'
 import './App.css'
 
 function App() {
-  // const [count, setCount] = useState(0)
-
   return (
   <div className="bg-slate-900 text-white min-h-screen flex flex-col items-center justify-center">
     <div>
@@ -76,6 +74,19 @@ function App() {
 
         <div className="text-yellow-200 flex flex-row justify-between text-3xl text-shadow-lg text-shadow-yellow-400/50">
           <code>Open To Work</code> <p>2026</p>
+        </div>
+
+        <div className="pt-5 text-yellow-200 flex flex-col text-3xl"> 
+          My Projects
+          <div className="flex flex-row gap-5 pt-5 text-gray-900">
+            <ul>
+              <li>
+                <button className="bg-yellow-400 hover:bg-yellow-300 text-xl transition-colors rounded-full p-2">
+                  Ecom Site
+                </button>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
