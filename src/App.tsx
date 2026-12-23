@@ -81,7 +81,8 @@ function App() {
           <div className="flex flex-row gap-5 pt-5 text-gray-900">
             <ul>
               <li>
-                <button className="bg-yellow-400 hover:bg-yellow-300 text-xl transition-colors rounded-full p-2">
+                <button className="bg-yellow-400 hover:bg-yellow-300 text-xl transition-colors rounded-full p-2" onlick=
+                {() => window.open('https://manlike-dragonfly-thrash.ngrok-free.dev/', '_blank')}>
                   Ecom Site
                 </button>
               </li>
