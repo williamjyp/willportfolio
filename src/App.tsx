@@ -1,7 +1,5 @@
-import { useState } from 'react'
+
 import myImage from './assets/DSCF9177.jpg'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
